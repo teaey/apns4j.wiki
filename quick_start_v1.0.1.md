@@ -14,7 +14,7 @@ Code examples
 ===
 
 ```
-//get a keystore
+        //get a keystore
         KeyStoreWraper keyStoreWrapper = KeyStoreHelper.getKeyStoreWraper("iphone_dev.p12", keyStorePasswd);
         //get apple server with env
         AppleNotificationServer appleNotificationServer = AppleNotificationServer.get(AppleGateway.ENV_DEVELOPMENT);
