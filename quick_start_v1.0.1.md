@@ -13,28 +13,28 @@ Add maven dependency
 Code examples
 ===
 
-1. get a keystore
+1 get a keystore
 ```
 KeyStoreWraper keyStoreWrapper = 
 KeyStoreHelper.getKeyStoreWraper("iphone_dev.p12", keyStorePasswd);
 ```
-2. get apple server with env
+2 get apple server with env
 ```
 AppleNotificationServer appleNotificationServer = 
 AppleNotificationServer.get(AppleGateway.ENV_DEVELOPMENT);
 ```
-3. init ssl socket factory
+3 init ssl socket factory
 ```
 SecuritySocketFactory socketFactory = SecuritySocketFactory.
 Builder.newBuilder().appleServer(appleNotificationServer).
 keyStoreWrapper(keyStoreWrapper).build();
 ```
-4. create a ssl socket
+4 create a ssl socket
 ```
 SecurityConnection connection = SecurityConnection.newSecurityConnection(socketFactory);
 Assert.assertNotNull(connection);
 ```
-5. create & init a notify payload
+5 create & init a notify payload
 
 ```
 NotifyPayload notifyPayload = NotifyPayload.newNotifyPayload();
