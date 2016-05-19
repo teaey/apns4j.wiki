@@ -45,7 +45,7 @@ notifyPayload.badge(2);
 //notifyPayload.alertBody("Pushed By \\\" apns4j");
 //notifyPayload.alertActionLocKey("Button Text");
 
-6. 
+6
 send 
 ```
 connection.sendAndFlush(deviceTokenString, notifyPayload);
