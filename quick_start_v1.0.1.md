@@ -15,15 +15,19 @@ Code examples
 
 //get a keystore
 ```
-KeyStoreWraper keyStoreWrapper = KeyStoreHelper.getKeyStoreWraper("iphone_dev.p12", keyStorePasswd);
+KeyStoreWraper keyStoreWrapper = 
+KeyStoreHelper.getKeyStoreWraper("iphone_dev.p12", keyStorePasswd);
 ```
 //get apple server with env
 ```
-AppleNotificationServer appleNotificationServer = AppleNotificationServer.get(AppleGateway.ENV_DEVELOPMENT);
+AppleNotificationServer appleNotificationServer = 
+AppleNotificationServer.get(AppleGateway.ENV_DEVELOPMENT);
 ```
 //init ssl socket factory
 ```
-SecuritySocketFactory socketFactory = SecuritySocketFactory.Builder.newBuilder().appleServer(appleNotificationServer).keyStoreWrapper(keyStoreWrapper).build();
+SecuritySocketFactory socketFactory = SecuritySocketFactory.
+Builder.newBuilder().appleServer(appleNotificationServer).
+keyStoreWrapper(keyStoreWrapper).build();
 ```
 //create a ssl socket
 ```
